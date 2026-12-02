@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10342c">
+    <meta name="description" content="Descubre la colección inaugural de Buk Ofe: pulsera, anillo y dúo de joyas con historia.">
+    <title>Catálogo | Buk Ofe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="catalogo.css">
+</head>
+<body class="catalog-page">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Buk Ofe, volver al inicio">
+            <img class="brand__logo" src="logo-buk-ofe.png" alt="Buk Ofe Joyería">
+        </a>
+        <a class="catalog-back" href="index.html">
+            <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+                <path d="M19 12H5m7 7-7-7 7-7"></path>
+            </svg>
+            <span>Volver al inicio</span>
+        </a>
+    </header>
+
+    <main class="catalog-main">
+        <section class="catalog-intro" aria-labelledby="catalog-title">
+            <p class="catalog-eyebrow"><span aria-hidden="true"></span> COLECCIÓN INAUGURAL</p>
+            <h1 id="catalog-title">Una historia para llevar contigo.</h1>
+            <p class="catalog-intro__description">
+                Piezas inspiradas en la naturaleza, creadas para acompañarte y recordarnos
+                el valor de cada historia.
+            </p>
+        </section>
+
+        <section class="product-grid" aria-label="Piezas de la colección Buk Ofe">
+            <article class="product-card">
+                <div class="product-card__image">
+                    <span class="product-card__number">01</span>
+                    <img
+                        src="pulsera-flotante.png"
+                        alt="Pulsera dorada abierta con detalles grabados y dos gemas"
+                        loading="lazy"
+                    >
+                </div>
+                <div class="product-card__details">
+                    <p class="product-card__type">PIEZA INDIVIDUAL</p>
+                    <div class="product-card__heading">
+                        <h2>Jun</h2>
+                        <p class="product-card__price">$2,450 <span>MXN</span></p>
+                    </div>
+                    <p class="product-card__description">
+                        Un brazalete abierto de relieves delicados, unido por el encuentro de dos gemas.
+                    </p>
+                    <div class="product-card__footer">
+                        <span>Hecha para contar</span>
+                        <span class="product-card__ornament" aria-hidden="true">✳</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-card__image">
+                    <span class="product-card__number">02</span>
+                    <img
+                        src="anillo-flotante.png"
+                        alt="Anillo dorado de diseño geométrico con una gema verde"
+                        loading="lazy"
+                    >
+                </div>
+                <div class="product-card__details">
+                    <p class="product-card__type">PIEZA INDIVIDUAL</p>
+                    <div class="product-card__heading">
+                        <h2>Dhipák</h2>
+                        <p class="product-card__price">$2,950 <span>MXN</span></p>
+                    </div>
+                    <p class="product-card__description">
+                        Una silueta geométrica que abraza una gema verde: naturaleza convertida en joya.
+                    </p>
+                    <div class="product-card__footer">
+                        <span>Hecho para contar</span>
+                        <span class="product-card__ornament" aria-hidden="true">✳</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card product-card--duo">
+                <div class="product-card__image">
+                    <span class="product-card__number">03</span>
+                    <span class="product-card__badge">PRECIO ESPECIAL</span>
+                    <img
+                        src="duo-buk-ofe.png"
+                        alt="Pulsera y anillo dorados de la colección Buk Ofe juntos"
+                        loading="lazy"
+                    >
+                </div>
+                <div class="product-card__details">
+                    <p class="product-card__type">LA HISTORIA COMPLETA</p>
+                    <div class="product-card__heading">
+                        <h2>Tujey (Dúo)</h2>
+                        <p class="product-card__price">$4,900 <span>MXN</span></p>
+                    </div>
+                    <p class="product-card__description">
+                        La pulsera y el anillo juntos, dos piezas que comparten una misma historia.
+                    </p>
+                    <div class="product-card__footer">
+                        <span>Dos piezas, una historia</span>
+                        <span class="product-card__ornament" aria-hidden="true">✳</span>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <footer class="catalog-footer">
+            <span class="catalog-footer__rule" aria-hidden="true"></span>
+            <p>Pronto llegarán nuevas historias hechas joyas.</p>
+            <span class="catalog-footer__signature">BUK OFE <span aria-hidden="true">·</span> JOYERÍA CON HISTORIA</span>
+        </footer>
+    </main>
+</body>
+</html>
